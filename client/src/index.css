@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Dark mode (default) — BurgerTime arcade */
+:root {
+  --bg: #0a0a1a;
+  --surface: #141428;
+  --border: #2a2a4a;
+  --text: #e8e8f0;
+  --text-muted: #8888aa;
+  --primary: #ff4444;
+  --primary-hover: #cc2222;
+  --accent-yellow: #ffd700;
+  --accent-green: #44ff44;
+  --accent-cyan: #44ffff;
+  --accent-orange: #ff8c00;
+  --danger: #ff4444;
+  --danger-hover: #cc2222;
+  --tag-bg: #2a1a1a;
+  --tag-border: #ff4444;
+  --radius: 4px;
+  --glow: 0 0 10px rgba(255, 68, 68, 0.3);
+  --font-arcade: 'Press Start 2P', monospace;
+  --table-row-hover: #1a1a30;
+  --secondary-hover-bg: #1e1e38;
+  --input-bg: #0e0e20;
+}
+
+/* Light mode */
+[data-theme="light"] {
+  --bg: #faf5e8;
+  --surface: #fff9ed;
+  --border: #ddd0b0;
+  --text: #2a1a00;
+  --text-muted: #8a7a5a;
+  --primary: #d42a00;
+  --primary-hover: #a82000;
+  --accent-yellow: #cc9900;
+  --accent-green: #228822;
+  --accent-cyan: #007788;
+  --accent-orange: #cc6600;
+  --danger: #d42a00;
+  --danger-hover: #a82000;
+  --tag-bg: #fff0e0;
+  --tag-border: #d42a00;
+  --glow: 0 0 8px rgba(212, 42, 0, 0.15);
+  --table-row-hover: #f5eed8;
+  --secondary-hover-bg: #f0e8d0;
+  --input-bg: #fff9ed;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
