@@ -1,0 +1,664 @@
+{
+  "database": [
+    {
+      "interview_id": "INT-005",
+      "date": "2024-11-19",
+      "interviewer": "Sarah Chen",
+      "respondent_name": "Jessica",
+      "transcript": "Interviewer: \"What's your relationship with burgers?\"\nJessica: \"Honestly? I grew up eating them every Sunday after church at this one place with my family. It's a tradition. So burgers are kind of nostalgic for me. Now I take my kids there sometimes and it's like full circle.\"\n\nInterviewer: \"What do you order?\"\nJessica: \"I like a simple burger—just meat, cheese, lettuce, tomato, a little mustard. Clean and classic. Nothing too fancy. But it has to be good quality beef, you know? Not some thin, grimy patty. And I'm picky about the bun—it should be soft but not falling apart.\"\n\nInterviewer: \"Where do you go?\"\nJessica: \"That place I mentioned, mostly. It's been around forever. They know my family there. We go like once a month. Sometimes on the weekends if the kids want to go somewhere for a meal. But not regularly. It's more of a special family thing.\"\n\nInterviewer: \"Would you eat burgers more often?\"\nJessica: \"Not really. I'm pretty health-conscious these days. I try to eat balanced meals for my kids and for myself. A burger is treat food. Plus with three kids, finding time for a sit-down meal is rare.\"\n\nInterviewer: \"Do you have any dietary constraints?\"\nJessica: \"Not personally, but I have one kid who's vegetarian now, so I'm always looking for options. The burger place doesn't have anything good for him. That's frustrating.\"\n\nInterviewer: \"What would make burger places more appealing to your family?\"\nJessica: \"Better vegetarian options for sure. And maybe healthier sides. Or at least being honest about nutrition info. I don't want to feel guilty giving my family a treat.\"",
+      "toppings": {
+        "liked": ["cheese", "lettuce", "tomato", "mustard"],
+        "disliked": [],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "local diner / family restaurant",
+          "details": "Long-standing family-owned place, post-church tradition",
+          "frequency": "Monthly"
+        }
+      ],
+      "meal_times": ["dinner / evening", "weekend gatherings"],
+      "primary_meal_occasion": "Sunday dinner / family meal",
+      "context": ["with family", "weekend hangout", "sit-down restaurant"],
+      "primary_context": "Family tradition / family meal",
+      "drivers": ["comfort food / nostalgia", "indulgence / treat", "social / family bonding", "habit / tradition"],
+      "key_phrases": ["nostalgic", "full circle", "They know my family there", "special family thing", "treat food"],
+      "taste_preferences": ["savory / umami-heavy", "classic / traditional"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Not explicitly mentioned, but willingness to go monthly for special meals suggests mid-range comfort",
+      "competitors": [],
+      "dietary_needs": ["family member vegetarian (child)"],
+      "unmet_needs": ["better vegetarian options for kids/family members", "healthier sides options", "better nutrition information transparency"],
+      "demographics": {
+        "age_range": "36-45",
+        "gender": "female",
+        "location": "suburban / small town",
+        "household_type": "family with kids (3 children)"
+      },
+      "quality_rating": "high",
+      "research_notes": "Articulate about family dynamics, tradition, and parenting concerns. Clear insight into value of family gathering places. Thoughtful about health consciousness balanced with tradition.",
+      "strategic_summary": "Jessica represents a family-oriented, nostalgia-driven burger consumer with lower frequency but high emotional value. She is a household gatekeeper increasingly balancing health consciousness with tradition. Key unmet need: vegetarian options for her child. She would likely increase visit frequency and spend if dietary diversity were addressed.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "low (monthly or less)",
+        "emotional_attachment": "very high — tied to family memory and ritual",
+        "health_consciousness": "moderate-high — actively manages family diet but allows indulgences",
+        "family_influence": "very high — three children and one vegetarian child drive all decisions",
+        "brand_loyalty": "high — single local establishment with deep personal history",
+        "novelty_seeking": "low — prefers classic, trusted flavors",
+        "decision_driver": "family tradition and establishment trust"
+      }
+    },
+    {
+      "interview_id": "INT-006",
+      "date": "2024-11-20",
+      "interviewer": "Sarah Chen",
+      "respondent_name": "Raymond",
+      "transcript": "Interviewer: \"What's your relationship with burgers?\"\nRaymond: \"I mean, I've been eating at the same diner since I was a kid. My dad used to take me there after Little League. Now I go alone sometimes, just to sit at the counter and have a burger and a coffee. It feels right.\"\n\nInterviewer: \"What do you order?\"\nRaymond: \"Double patty, American cheese, pickles, ketchup, mustard. Always. I've never deviated. Why mess with something that works? The fries have to be crispy though. I'll send them back if they're soggy.\"\n\nInterviewer: \"Where do you go?\"\nRaymond: \"Same place. Marge's. It's a diner off Route 9. Been there my whole life. I go every couple weeks, sometimes more if I've had a rough week at work.\"\n\nInterviewer: \"Would you try a new burger place?\"\nRaymond: \"Probably not. I've been to those gourmet places—the kind with truffle aioli and all that. It's not for me. I want a burger to taste like a burger.\"\n\nInterviewer: \"Any dietary stuff?\"\nRaymond: \"None. I eat everything. I probably should watch my cholesterol but I try not to think about that.\"\n\nInterviewer: \"What would you change about your burger spot?\"\nRaymond: \"Nothing. Leave it alone. Maybe just keep the prices from going up too much.\"",
+      "toppings": {
+        "liked": ["American cheese", "pickles", "ketchup", "mustard"],
+        "disliked": ["truffle aioli", "gourmet toppings"],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "local diner",
+          "details": "Marge's Diner, off Route 9, childhood establishment",
+          "frequency": "every 2 weeks, sometimes more during stressful periods"
+        }
+      ],
+      "meal_times": ["lunch", "dinner / evening"],
+      "primary_meal_occasion": "solo comfort meal / stress relief",
+      "context": ["solo / alone", "sit-down restaurant"],
+      "primary_context": "Solo comfort meal at longtime familiar spot",
+      "drivers": ["comfort food / nostalgia", "habit / tradition", "stress relief"],
+      "key_phrases": ["it feels right", "why mess with something that works", "I want a burger to taste like a burger"],
+      "taste_preferences": ["classic / traditional", "savory / umami-heavy", "salty"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Concerned about price increases at his regular spot; doesn't want costs to creep up",
+      "competitors": [
+        {
+          "name": "gourmet burger places",
+          "context": "visited but rejected — too fancy, not authentic"
+        }
+      ],
+      "dietary_needs": [],
+      "unmet_needs": ["price stability at beloved local establishment"],
+      "demographics": {
+        "age_range": "46-55",
+        "gender": "male",
+        "location": "suburban / small town",
+        "household_type": "single or couple, no children mentioned"
+      },
+      "quality_rating": "high",
+      "research_notes": "Strong brand loyalty to a single establishment built over decades. Resistant to novelty. Uses burger outings as personal stress management ritual. No dietary concerns but aware of health implications.",
+      "strategic_summary": "Raymond is a nostalgic diner loyalist whose visits are emotionally driven and habitual. Price sensitivity and anti-gourmet sentiment define his segment. He represents customers who will not be won by innovation—only by consistency and trust.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "moderate (every 1-2 weeks)",
+        "emotional_attachment": "very high — solitary ritual tied to childhood and stress management",
+        "health_consciousness": "low — aware but dismissive",
+        "family_influence": "none",
+        "brand_loyalty": "extremely high — single establishment, lifelong",
+        "novelty_seeking": "very low — actively rejects gourmet/novelty formats",
+        "decision_driver": "nostalgia and routine"
+      }
+    },
+    {
+      "interview_id": "INT-007",
+      "date": "2024-11-21",
+      "interviewer": "Marcus Webb",
+      "respondent_name": "Priya",
+      "transcript": "Interviewer: \"Tell me about your burger habits.\"\nPriya: \"Honestly I don't eat them super often. I work long hours and usually just grab something quick. But like once a week I'll do a drive-thru on the way home. It's not glamorous but it's fast.\"\n\nInterviewer: \"What do you usually get?\"\nPriya: \"Whatever combo is easiest to eat in the car. Usually a chicken sandwich or a regular burger—double with cheese and bacon. Something filling. I don't really customize.\"\n\nInterviewer: \"Where do you go?\"\nPriya: \"McDonald's mostly. Sometimes Wendy's if I want a Frosty. I know it's not great quality but it does the job. I'm not going to pretend otherwise.\"\n\nInterviewer: \"What matters most when you choose?\"\nPriya: \"Speed, honestly. If the drive-thru line is too long I'll go somewhere else. I don't have time to wait 20 minutes.\"\n\nInterviewer: \"Do you have any dietary restrictions?\"\nPriya: \"I try to avoid red meat a few days a week. Not strict about it. But I do look at calories sometimes if I'm paying attention.\"\n\nInterviewer: \"What would make your experience better?\"\nPriya: \"Better mobile ordering that actually works. And I want the order to be right. I can't tell you how many times something's been wrong in the bag and I'm already on the highway.\"",
+      "toppings": {
+        "liked": ["cheese", "bacon"],
+        "disliked": [],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "McDonald's",
+          "details": "Primary drive-thru destination, convenient on commute route",
+          "frequency": "weekly"
+        },
+        {
+          "type": "Wendy's",
+          "details": "Occasional alternative, especially for Frosty",
+          "frequency": "occasional"
+        }
+      ],
+      "meal_times": ["dinner / evening", "not time-specific"],
+      "primary_meal_occasion": "weeknight drive-thru after work",
+      "context": ["drive-thru / on-the-go", "solo / alone"],
+      "primary_context": "Quick convenience meal during commute",
+      "drivers": ["convenience / quick option", "habit / tradition"],
+      "key_phrases": ["does the job", "I don't have time to wait", "already on the highway"],
+      "taste_preferences": ["savory / umami-heavy", "salty"],
+      "price_sensitivity": "budget-conscious",
+      "price_notes": "Prioritizes combo value and speed over quality; cost-efficiency matters",
+      "competitors": [
+        {
+          "name": "Wendy's",
+          "context": "Used as occasional alternative when craving Frosty"
+        }
+      ],
+      "dietary_needs": ["reduces red meat a few days a week (not strict)"],
+      "unmet_needs": ["reliable mobile ordering experience", "order accuracy at drive-thru"],
+      "demographics": {
+        "age_range": "26-35",
+        "gender": "female",
+        "location": "urban / suburban commuter",
+        "household_type": "single"
+      },
+      "quality_rating": "high",
+      "research_notes": "Classic convenience-driven consumer. Highly aware of time constraints. Not emotionally invested in brand—speed and accuracy are primary drivers. Light health awareness without behavioral change.",
+      "strategic_summary": "Priya is a time-pressured young professional who uses fast food as a functional solution. Digital ordering reliability and order accuracy are her top pain points. Brand loyalty is weak and purely logistical. Improving app UX and order accuracy could retain this segment.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "moderate (weekly drive-thru)",
+        "emotional_attachment": "low — purely transactional",
+        "health_consciousness": "low-moderate — occasional calorie awareness without firm rules",
+        "family_influence": "none",
+        "brand_loyalty": "low — speed-dependent, not brand-dependent",
+        "novelty_seeking": "low — defaults to familiar combo orders",
+        "decision_driver": "speed and convenience"
+      }
+    },
+    {
+      "interview_id": "INT-008",
+      "date": "2024-11-22",
+      "interviewer": "Marcus Webb",
+      "respondent_name": "Derek",
+      "transcript": "Interviewer: \"How often do you eat burgers?\"\nDerek: \"I mean, I seek them out. It's a hobby almost. If I'm traveling somewhere new I'll look up what the best local burger spot is. I've driven 45 minutes for a good burger before.\"\n\nInterviewer: \"What do you look for?\"\nDerek: \"Everything matters. The beef blend, the fat ratio, the char on the patty. I like a smash burger ideally—good crust, double stack. Cheese has to be American or sharp cheddar—nothing else melts right. And I'm a sucker for a good house sauce. I'll try any special sauce.\"\n\nInterviewer: \"Where do you go regularly?\"\nDerek: \"There's a place near me I go weekly. But I'm always trying new spots. I follow a few burger Instagram accounts. I'll see something and I need to go try it.\"\n\nInterviewer: \"What do you spend?\"\nDerek: \"I don't really think about it. If it's $18 and it's great, that's worth it. I've paid $22 for a burger and been totally fine with it.\"\n\nInterviewer: \"Any dietary stuff?\"\nDerek: \"None. I eat everything. That's the goal.\"\n\nInterviewer: \"What do you wish more places had?\"\nDerek: \"More experimentation. I want to see wagyu blends, smoked patties, interesting regional styles. I get bored of the same seven toppings everywhere.\"",
+      "toppings": {
+        "liked": ["American cheese", "sharp cheddar", "house sauce / special sauce", "caramelized onions", "crispy onion strings"],
+        "disliked": [],
+        "other": ["wagyu beef", "smoked patty (wished for)"]
+      },
+      "locations": [
+        {
+          "type": "local specialty burger spot",
+          "details": "Regular weekly destination near home",
+          "frequency": "weekly"
+        },
+        {
+          "type": "various new spots",
+          "details": "Actively seeks out new burger restaurants when traveling or via social media discovery",
+          "frequency": "several times per month"
+        }
+      ],
+      "meal_times": ["lunch", "dinner / evening", "not time-specific"],
+      "primary_meal_occasion": "intentional food exploration / planned burger outing",
+      "context": ["solo / alone", "social gathering / friends", "sit-down restaurant"],
+      "primary_context": "Deliberate premium burger experience",
+      "drivers": ["specific craving (flavors, textures)", "adventurous / novelty seeking", "indulgence / treat"],
+      "key_phrases": ["it's a hobby almost", "driven 45 minutes for a good burger", "I need to go try it", "fat ratio"],
+      "taste_preferences": ["savory / umami-heavy", "rich / indulgent", "adventurous / unusual flavors"],
+      "price_sensitivity": "premium",
+      "price_notes": "Willingly pays $18-22 for a quality burger; price is not a decision factor",
+      "competitors": [],
+      "dietary_needs": [],
+      "unmet_needs": ["more menu experimentation", "regional and specialty beef blends", "more creative topping combinations beyond the standard seven"],
+      "demographics": {
+        "age_range": "26-35",
+        "gender": "male",
+        "location": "urban",
+        "household_type": "single"
+      },
+      "quality_rating": "high",
+      "research_notes": "Enthusiast-level consumer who is also a social media amplifier. Very high willingness to pay and travel. Would be an ideal early adopter and word-of-mouth driver for innovative menus.",
+      "strategic_summary": "Derek is a premium foodie whose burger consumption is driven by curiosity and craft appreciation. He represents a high-value, high-engagement segment with strong social amplification potential. Menu innovation and chef-driven specials would retain and excite him.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "high (weekly minimum, often more)",
+        "emotional_attachment": "high — identity-level passion for burger craft",
+        "health_consciousness": "very low — no restrictions, no concern",
+        "family_influence": "none",
+        "brand_loyalty": "low — actively seeks variety, no single loyalty",
+        "novelty_seeking": "very high — core motivation",
+        "decision_driver": "ingredient quality and novelty"
+      }
+    },
+    {
+      "interview_id": "INT-009",
+      "date": "2024-11-23",
+      "interviewer": "Sarah Chen",
+      "respondent_name": "Tamara",
+      "transcript": "Interviewer: \"How do burgers fit into your life?\"\nTamara: \"We're a family of five and money is tight. Burgers are one of the cheaper options when we go out. Usually we do McDonald's or Burger King—wherever there's a good deal or coupon.\"\n\nInterviewer: \"What do you order?\"\nTamara: \"Whatever's on the value menu. Quarter Pounder, sometimes a Whopper if there's a BOGO. The kids get Happy Meals. I try not to spend more than like twenty-five dollars total for the family.\"\n\nInterviewer: \"How often do you go?\"\nTamara: \"Maybe twice a month. It's a treat for the kids when they've had a good week at school.\"\n\nInterviewer: \"Any dietary needs?\"\nTamara: \"My youngest has a dairy allergy, which makes it tricky. I always have to customize his order. Sometimes they get it wrong and it's stressful.\"\n\nInterviewer: \"What would help?\"\nTamara: \"Better allergy labeling. And I wish the app actually saved my customizations so I don't have to re-enter everything every time. It wastes so much time. And more value deals—like family bundle meals.\"",
+      "toppings": {
+        "liked": ["standard toppings on value menu items"],
+        "disliked": ["dairy (for child with allergy)"],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "McDonald's",
+          "details": "Primary choice for value meals and Happy Meals",
+          "frequency": "1-2x per month"
+        },
+        {
+          "type": "Burger King",
+          "details": "Used when BOGO or promotional deals are available",
+          "frequency": "occasional"
+        }
+      ],
+      "meal_times": ["dinner / evening", "weekend gatherings"],
+      "primary_meal_occasion": "family reward meal / budget outing",
+      "context": ["with family", "drive-thru / on-the-go"],
+      "primary_context": "Budget family meal treat",
+      "drivers": ["convenience / quick option", "indulgence / treat", "habit / tradition"],
+      "key_phrases": ["money is tight", "wherever there's a good deal", "treat for the kids", "stressful"],
+      "taste_preferences": ["classic / traditional", "mild / not spicy"],
+      "price_sensitivity": "budget-conscious",
+      "price_notes": "Hard $25 family budget cap; relies heavily on value menus, coupons, and BOGO promotions",
+      "competitors": [
+        {
+          "name": "Burger King",
+          "context": "Used interchangeably with McDonald's based on current deals"
+        }
+      ],
+      "dietary_needs": ["child with dairy allergy"],
+      "unmet_needs": ["better allergy labeling at fast food restaurants", "saved customizations in mobile app", "family bundle meal deals"],
+      "demographics": {
+        "age_range": "36-45",
+        "gender": "female",
+        "location": "suburban",
+        "household_type": "family with kids (3 children)"
+      },
+      "quality_rating": "high",
+      "research_notes": "Price-sensitive household gatekeeper managing dietary restriction under significant budget pressure. App UX frustration is a meaningful pain point. Strong candidate for family-oriented loyalty programs.",
+      "strategic_summary": "Tamara is a budget-constrained family gatekeeper who relies on promotions and value menus. Allergy management adds cognitive load to every order. App improvements and allergy tooling would meaningfully improve her experience and loyalty.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "low-moderate (1-2x per month)",
+        "emotional_attachment": "moderate — burger outing is a reward ritual for children",
+        "health_consciousness": "low on personal level, high vigilance around child's dairy allergy",
+        "family_influence": "very high — entire decision tree driven by family needs and budget",
+        "brand_loyalty": "moderate — deal-driven, not emotionally loyal to any brand",
+        "novelty_seeking": "very low — defaults to known value items",
+        "decision_driver": "price and promotions"
+      }
+    },
+    {
+      "interview_id": "INT-010",
+      "date": "2024-11-24",
+      "interviewer": "Marcus Webb",
+      "respondent_name": "Lena",
+      "transcript": "Interviewer: \"How do you feel about burgers?\"\nLena: \"My husband eats them. I'll eat them occasionally but honestly I'm mostly plant-based now. I'll do a veggie burger if it's a really good one. Like an actual good one, not a frozen hockey puck.\"\n\nInterviewer: \"What makes a good veggie burger to you?\"\nLena: \"Texture is everything. It can't be mushy. I want some char, some crust, good seasoning. I actually like the Beyond Burger but only when it's cooked well. And the toppings matter more because the patty has less inherent flavor—so I want avocado, maybe a little spice, good sauce.\"\n\nInterviewer: \"Where do you go?\"\nLena: \"Mostly places my husband suggests. He loves a local spot near us. I'll get the veggie option there. Or sometimes Shake Shack because their 'Shroom Burger is actually solid.\"\n\nInterviewer: \"How often?\"\nLena: \"Maybe once every three weeks. I don't seek them out but I'm not against it.\"\n\nInterviewer: \"What do you wish was different?\"\nLena: \"I wish more regular burger places took their plant-based options seriously. They add one sad black bean patty and call it a day. Put some thought into it. I'd go out more often if I had real options.\"",
+      "toppings": {
+        "liked": ["avocado", "jalapeños", "special sauce / house sauce"],
+        "disliked": ["mushy texture (texture preference, not topping)"],
+        "other": ["plant-based patty (Beyond Burger)"]
+      },
+      "locations": [
+        {
+          "type": "local specialty burger spot",
+          "details": "Husband's preferred spot; Lena orders veggie option",
+          "frequency": "every 3 weeks"
+        },
+        {
+          "type": "Shake Shack",
+          "details": "Occasional visit for the 'Shroom Burger",
+          "frequency": "occasional"
+        }
+      ],
+      "meal_times": ["dinner / evening", "weekend gatherings"],
+      "primary_meal_occasion": "shared meal with partner",
+      "context": ["with family", "sit-down restaurant", "date night / romantic"],
+      "primary_context": "Shared meal with partner, plant-based option required",
+      "drivers": ["social / family bonding", "specific craving (texture and quality)"],
+      "key_phrases": ["texture is everything", "put some thought into it", "sad black bean patty", "real options"],
+      "taste_preferences": ["savory / umami-heavy", "adventurous / unusual flavors", "spicy"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Willing to pay mid-range prices for quality plant-based option; visits premium spots like Shake Shack without hesitation",
+      "competitors": [
+        {
+          "name": "Shake Shack",
+          "context": "Valued specifically for quality mushroom burger offering"
+        }
+      ],
+      "dietary_needs": ["primarily plant-based / flexitarian"],
+      "unmet_needs": ["thoughtfully designed plant-based patty options at mainstream burger restaurants", "better texture and seasoning in veggie burgers"],
+      "demographics": {
+        "age_range": "26-35",
+        "gender": "female",
+        "location": "urban",
+        "household_type": "couple"
+      },
+      "quality_rating": "high",
+      "research_notes": "Flexitarian consumer who represents a growing segment requiring quality plant-based execution. Currently underserved at most locations. Her husband is likely an omnivore—she represents the household veto dynamic.",
+      "strategic_summary": "Lena is a flexitarian whose visit frequency is directly constrained by plant-based option quality. A well-executed veggie burger program would convert her from an occasional reluctant visitor to a regular. She also influences her partner's restaurant selection.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "low (every 3 weeks, reluctant participant)",
+        "emotional_attachment": "low — food is functional and values-driven",
+        "health_consciousness": "high — mostly plant-based by choice",
+        "family_influence": "moderate — defers to partner's restaurant preference but exercises veto on menu quality",
+        "brand_loyalty": "low — quality-driven, not brand-driven",
+        "novelty_seeking": "moderate — open to good plant-based innovation",
+        "decision_driver": "plant-based option quality and texture execution"
+      }
+    },
+    {
+      "interview_id": "INT-011",
+      "date": "2024-11-25",
+      "interviewer": "Sarah Chen",
+      "respondent_name": "Marcus",
+      "transcript": "Interviewer: \"How often do you eat burgers?\"\nMarcus: \"A lot. Like probably four or five times a week. It's my go-to. McDonald's, Burger King—I've got my order memorized everywhere.\"\n\nInterviewer: \"What do you get?\"\nMarcus: \"Big Mac, always. Or a Double Quarter Pounder when I'm hungry. I know it by heart. Same order, same place, same time basically.\"\n\nInterviewer: \"Why McDonald's specifically?\"\nMarcus: \"It's consistent. I know what I'm getting. I've been burned by places that are fine one day and different the next. At least McDonald's is the same everywhere.\"\n\nInterviewer: \"How do you feel about trying new places?\"\nMarcus: \"Not really my thing. I tried some fancy burger place my coworker recommended. It was like twelve dollars more and honestly the Big Mac is better. That's my honest opinion.\"\n\nInterviewer: \"Any dietary stuff?\"\nMarcus: \"Nah, nothing. I'm young, I don't worry about it.\"\n\nInterviewer: \"What would make it better?\"\nMarcus: \"Just keep the prices down. And get the app working—the McDonald's rewards app glitches on me constantly. I'd order more if it actually worked.\"",
+      "toppings": {
+        "liked": ["special sauce / house sauce", "cheese", "lettuce", "onions", "pickles"],
+        "disliked": [],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "McDonald's",
+          "details": "Primary and near-exclusive choice; Big Mac and Double Quarter Pounder are habitual orders",
+          "frequency": "4-5 times per week"
+        },
+        {
+          "type": "Burger King",
+          "details": "Occasional backup",
+          "frequency": "occasional"
+        }
+      ],
+      "meal_times": ["lunch", "dinner / evening", "late night / snack"],
+      "primary_meal_occasion": "daily convenience meal",
+      "context": ["solo / alone", "drive-thru / on-the-go"],
+      "primary_context": "Habitual fast food consumption",
+      "drivers": ["convenience / quick option", "habit / tradition", "comfort food / nostalgia"],
+      "key_phrases": ["I know what I'm getting", "same order same place same time", "Big Mac is better", "keep the prices down"],
+      "taste_preferences": ["classic / traditional", "savory / umami-heavy", "salty"],
+      "price_sensitivity": "budget-conscious",
+      "price_notes": "Highly price-sensitive; rejected premium burger at $12 more and prefers fast food price points",
+      "competitors": [
+        {
+          "name": "gourmet burger restaurant (unnamed)",
+          "context": "Tried on coworker recommendation, rejected — too expensive and not preferred over Big Mac"
+        }
+      ],
+      "dietary_needs": [],
+      "unmet_needs": ["stable and reliable McDonald's rewards app", "price stability on core menu items"],
+      "demographics": {
+        "age_range": "18-25",
+        "gender": "male",
+        "location": "urban",
+        "household_type": "single"
+      },
+      "quality_rating": "medium",
+      "research_notes": "Very high frequency fast food loyalist. Strong brand consistency preference. Digital experience frustration is a churn risk. Represents younger single male segment with zero health concern.",
+      "strategic_summary": "Marcus is a high-frequency fast food loyalist whose relationship with McDonald's is nearly identity-level. He is deeply resistant to premiumization. App reliability is the primary operational pain point that could reduce visit frequency if unresolved.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "very high (4-5x per week)",
+        "emotional_attachment": "moderate — comfort through consistency, not deep nostalgia",
+        "health_consciousness": "very low — no awareness or concern",
+        "family_influence": "none",
+        "brand_loyalty": "very high — McDonald's exclusive, resists all alternatives",
+        "novelty_seeking": "very low — consistency is the value proposition",
+        "decision_driver": "price consistency and brand predictability"
+      }
+    },
+    {
+      "interview_id": "INT-012",
+      "date": "2024-11-26",
+      "interviewer": "Marcus Webb",
+      "respondent_name": "Diane",
+      "transcript": "Interviewer: \"Tell me about your burger habits.\"\nDiane: \"I eat them maybe once a month, sometimes less. I watch what I eat pretty carefully. I have high blood pressure so I try to avoid sodium when I can. But sometimes you just want a burger.\"\n\nInterviewer: \"What do you look for?\"\nDiane: \"Something lighter if possible. I'll skip the bun sometimes—do a lettuce wrap if they have that. And I try to avoid bacon and extra salt. But I still want it to taste good, you know? Not like cardboard.\"\n\nInterviewer: \"Where do you go?\"\nDiane: \"I'll go to a sit-down place with a menu I can actually look at. Not fast food—too many unknowns. I like knowing the ingredients. A local place or something like that.\"\n\nInterviewer: \"What would make you go more often?\"\nDiane: \"More transparency on sodium and nutrition. Actual choices—not just a side salad as the only healthy option. And I love when places offer a half-portion option. I don't need a half-pound of beef.\"\n\nInterviewer: \"Any other thoughts?\"\nDiane: \"I think restaurants underestimate how many people my age are trying to eat better but still want to enjoy life. You can serve both.\"",
+      "toppings": {
+        "liked": ["lettuce", "tomato"],
+        "disliked": ["bacon", "extra salt"],
+        "other": ["lettuce wrap bun substitute"]
+      },
+      "locations": [
+        {
+          "type": "local sit-down restaurant",
+          "details": "Prefers table-service restaurant with visible, transparent menu",
+          "frequency": "once a month or less"
+        }
+      ],
+      "meal_times": ["dinner / evening", "weekend gatherings"],
+      "primary_meal_occasion": "planned sit-down meal with intentional health consideration",
+      "context": ["sit-down restaurant", "solo / alone", "with family"],
+      "primary_context": "Health-conscious treat meal",
+      "drivers": ["indulgence / treat", "specific craving"],
+      "key_phrases": ["sometimes you just want a burger", "too many unknowns", "you can serve both", "restaurants underestimate"],
+      "taste_preferences": ["classic / traditional", "mild / not spicy", "savory / umami-heavy"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Willing to pay more for a place with menu transparency and portion flexibility",
+      "competitors": [],
+      "dietary_needs": ["managing high blood pressure — low sodium preference"],
+      "unmet_needs": ["sodium and nutrition transparency on menus", "half-portion or smaller burger options", "more healthy sides beyond salad"],
+      "demographics": {
+        "age_range": "55+",
+        "gender": "female",
+        "location": "suburban",
+        "household_type": "couple or single (no children mentioned)"
+      },
+      "quality_rating": "high",
+      "research_notes": "Health-first older consumer with medical dietary considerations. Clear unmet need for nutrition transparency and portion flexibility. Represents an underserved 55+ health-aware segment.",
+      "strategic_summary": "Diane represents health-conscious older consumers who want to participate in burger culture without compromising medical needs. Sodium transparency, lettuce-wrap options, and smaller portions would unlock this segment. She also advocates for it, suggesting community influence.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "low (once a month or less)",
+        "emotional_attachment": "moderate — craving-driven but constrained by health",
+        "health_consciousness": "very high — medically motivated dietary management",
+        "family_influence": "low — decisions are self-directed",
+        "brand_loyalty": "low — transparency and menu quality override brand preference",
+        "novelty_seeking": "low — prefers known, controllable options",
+        "decision_driver": "nutritional transparency and portion control"
+      }
+    },
+    {
+      "interview_id": "INT-013",
+      "date": "2024-11-27",
+      "interviewer": "Sarah Chen",
+      "respondent_name": "Jordan",
+      "transcript": "Interviewer: \"What does a burger mean to you?\"\nJordan: \"It's a social thing more than anything. Like, I went to Five Guys last week with my whole friend group after a bar crawl. The week before it was someone's birthday and we did this smash burger pop-up. It's always tied to something happening.\"\n\nInterviewer: \"What do you get?\"\nJordan: \"I love stacking toppings. I'll do bacon, jalapeños, fried egg, caramelized onions, some kind of special sauce. Go big. Half the fun is building it.\"\n\nInterviewer: \"How often do you eat burgers?\"\nJordan: \"Probably once a week, maybe twice. More on weekends. It's easy to default to when you're out with people.\"\n\nInterviewer: \"Where do you go?\"\nJordan: \"Five Guys when it's casual and we need something open late. Pop-ups and new spots when someone finds something on TikTok. I follow a few local food accounts. I like discovering stuff.\"\n\nInterviewer: \"Any dietary stuff?\"\nJordan: \"Nothing. I eat it all.\"\n\nInterviewer: \"What do you wish was different?\"\nJordan: \"I wish more places were just open later. We're usually out past midnight and options get limited. And more fun limited-time stuff. The birthday thing we did had a secret menu item and that was just a great time.\"",
+      "toppings": {
+        "liked": ["bacon", "jalapeños", "fried egg", "caramelized onions", "special sauce / house sauce"],
+        "disliked": [],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "Five Guys",
+          "details": "Go-to for late-night group hangouts after bar events",
+          "frequency": "weekly or more"
+        },
+        {
+          "type": "food pop-ups",
+          "details": "Discovered via TikTok and local food accounts; used for social events",
+          "frequency": "several times a month"
+        }
+      ],
+      "meal_times": ["late night / snack", "weekend gatherings"],
+      "primary_meal_occasion": "post-bar or social group hangout",
+      "context": ["social gathering / friends", "sit-down restaurant"],
+      "primary_context": "Social group meal and discovery experience",
+      "drivers": ["social / family bonding", "indulgence / treat", "specific craving", "novelty / adventurous"],
+      "key_phrases": ["it's always tied to something happening", "go big", "half the fun is building it", "great time", "open later"],
+      "taste_preferences": ["rich / indulgent", "spicy", "adventurous / unusual flavors"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Comfortable spending mid-range; not price-driven, experience-driven",
+      "competitors": [
+        {
+          "name": "smash burger pop-up (unnamed)",
+          "context": "Positive experience; discovery driven by social media"
+        }
+      ],
+      "dietary_needs": [],
+      "unmet_needs": ["more late-night burger options after midnight", "limited-time and secret menu items for social occasions"],
+      "demographics": {
+        "age_range": "18-25",
+        "gender": "non-binary",
+        "location": "urban",
+        "household_type": "roommates"
+      },
+      "quality_rating": "high",
+      "research_notes": "Social-first consumer with strong TikTok/social media influence on restaurant discovery. Late-night hours are a meaningful operational gap. High topping engagement suggests love of customization and build-your-own formats.",
+      "strategic_summary": "Jordan represents the social/college-age consumer whose burger visits are socially triggered and experience-oriented. Late-night availability and limited-time novelty items are key unmet needs. Social media presence and shareable menu moments drive this segment's discovery.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "high (weekly, often more on weekends)",
+        "emotional_attachment": "moderate — social and experiential rather than sentimental",
+        "health_consciousness": "very low — no restrictions, fully indulgent",
+        "family_influence": "none — peer group is the influence",
+        "brand_loyalty": "low — Five Guys as social default but always exploring",
+        "novelty_seeking": "high — pop-ups, limited menus, TikTok discoveries",
+        "decision_driver": "social context and novelty"
+      }
+    },
+    {
+      "interview_id": "INT-014",
+      "date": "2024-11-28",
+      "interviewer": "Marcus Webb",
+      "respondent_name": "Gary",
+      "transcript": "Interviewer: \"Tell me about your burger history.\"\nGary: \"I've been going to Riverside Grill since 1987. That's not an exaggeration. My dad took me there when I was a kid. Now I take my grandkids. Three generations of the same booth.\"\n\nInterviewer: \"What do you order?\"\nGary: \"The Riverside Burger. That's it. It's been on the menu since before I was a customer. Meat, onions, pickles, mustard, special sauce. Nothing else.\"\n\nInterviewer: \"How often do you go?\"\nGary: \"Every Sunday. Without fail. More if there's a family occasion.\"\n\nInterviewer: \"Would you go anywhere else?\"\nGary: \"I'd rather not eat a burger than go somewhere else. The food is fine but it's not really about the food anymore. I know the owner. My kids had their first burgers there. You don't replace that.\"\n\nInterviewer: \"What concerns you about the place?\"\nGary: \"The owner is getting older and I worry about what happens when he retires. I've heard rumors about selling. That would be a loss for the whole community, not just me.\"\n\nInterviewer: \"Any dietary stuff?\"\nGary: \"I'm diabetic so I watch the bread. Sometimes I ask for extra lettuce or I'll just eat it without the bun. They know to ask me now without me having to say anything.\"",
+      "toppings": {
+        "liked": ["onions", "pickles", "mustard", "special sauce / house sauce"],
+        "disliked": [],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "local diner / family restaurant",
+          "details": "Riverside Grill — 3-generation relationship, Sunday tradition since 1987",
+          "frequency": "every Sunday, more for family occasions"
+        }
+      ],
+      "meal_times": ["dinner / evening", "weekend gatherings"],
+      "primary_meal_occasion": "Sunday family gathering tradition",
+      "context": ["with family", "sit-down restaurant"],
+      "primary_context": "Multi-generational family tradition",
+      "drivers": ["comfort food / nostalgia", "habit / tradition", "social / family bonding"],
+      "key_phrases": ["three generations of the same booth", "you don't replace that", "they know to ask me now", "a loss for the whole community"],
+      "taste_preferences": ["classic / traditional", "savory / umami-heavy"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Price is not a consideration — relationship and experience value far exceed any cost calculation",
+      "competitors": [],
+      "dietary_needs": ["diabetic — low carb, sometimes removes bun"],
+      "unmet_needs": ["concern about beloved establishment's continuity / succession planning"],
+      "demographics": {
+        "age_range": "55+",
+        "gender": "male",
+        "location": "small town / suburban",
+        "household_type": "family (grandchildren)"
+      },
+      "quality_rating": "high",
+      "research_notes": "Deeply emotionally embedded loyalist spanning decades. Represents the highest expression of establishment loyalty. His dietary accommodation is handled by staff — an example of relationship-driven service. Community attachment is a defining characteristic.",
+      "strategic_summary": "Gary exemplifies the multi-generational local loyalist for whom the burger is secondary to the ritual and relationship. Losing this establishment would sever a lifelong emotional anchor. Represents a community identity segment that small independent operators must understand and serve to survive.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "high (weekly, ritualized)",
+        "emotional_attachment": "extreme — multi-decade, multi-generational, community identity",
+        "health_consciousness": "moderate — manages diabetes, relies on staff to accommodate",
+        "family_influence": "very high — carries tradition through grandchildren",
+        "brand_loyalty": "absolute — would not substitute with any other establishment",
+        "novelty_seeking": "none — same order since childhood",
+        "decision_driver": "ritual, relationship, and community belonging"
+      }
+    },
+    {
+      "interview_id": "INT-015",
+      "date": "2024-11-29",
+      "interviewer": "Sarah Chen",
+      "respondent_name": "Kevin",
+      "transcript": "Interviewer: \"How often do you eat burgers?\"\nKevin: \"More than I should. I work from home so I'll order delivery like three times a week. It's too easy. I open the app, tap a few things, it's there in thirty minutes.\"\n\nInterviewer: \"What do you order?\"\nKevin: \"Depends on my mood. Sometimes I want something loaded—bacon, fried egg, the works. Other days I want something simple. I switch between a few places on Uber Eats.\"\n\nInterviewer: \"Which places do you use?\"\nKevin: \"There's a local smash burger place I really like. Also a national chain sometimes. Delivery fees add up so I'll bundle orders when I can.\"\n\nInterviewer: \"Any dietary stuff?\"\nKevin: \"I've been trying to cut back on red meat. My doctor told me I should. I'll do turkey burgers or chicken sometimes but honestly I cave. Red meat just tastes better to me.\"\n\nInterviewer: \"What would improve your experience?\"\nKevin: \"Delivery reliability. Half the time the fries are soggy and the burger is lukewarm. The packaging sucks. I've started ordering without fries because it's not worth it. Also wish there were better low-calorie options that aren't boring. Like, I know I should eat less but I don't want to eat a sad salad.\"",
+      "toppings": {
+        "liked": ["bacon", "fried egg", "cheese"],
+        "disliked": [],
+        "other": []
+      },
+      "locations": [
+        {
+          "type": "delivery via Uber Eats",
+          "details": "Primary consumption mode; local smash burger spot and occasional national chain",
+          "frequency": "3x per week"
+        }
+      ],
+      "meal_times": ["lunch", "dinner / evening", "not time-specific"],
+      "primary_meal_occasion": "work-from-home convenience delivery meal",
+      "context": ["solo / alone"],
+      "primary_context": "Remote work convenience meal via delivery",
+      "drivers": ["convenience / quick option", "specific craving", "habit / tradition"],
+      "key_phrases": ["too easy", "delivery fees add up", "I cave", "sad salad"],
+      "taste_preferences": ["rich / indulgent", "savory / umami-heavy"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Aware of delivery fee accumulation; bundles orders to optimize spend; not price-averse but cost-conscious",
+      "competitors": [],
+      "dietary_needs": ["trying to reduce red meat on doctor's advice (not strictly followed)"],
+      "unmet_needs": ["better delivery packaging to maintain food temperature and fry quality", "lower-calorie options that are still satisfying and not boring"],
+      "demographics": {
+        "age_range": "26-35",
+        "gender": "male",
+        "location": "urban / suburban (works from home)",
+        "household_type": "single"
+      },
+      "quality_rating": "high",
+      "research_notes": "Delivery-native consumer whose burger experience is entirely at-home. Packaging quality degrades satisfaction post-delivery. Health awareness creates internal conflict but does not change behavior. Represents growing WFH delivery segment.",
+      "strategic_summary": "Kevin is a delivery-dependent WFH consumer whose satisfaction is constrained by packaging and fulfillment quality rather than menu. Delivery-optimized packaging and satisfying lighter options would address both his experience and his unresolved health tension.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "high (3x per week via delivery)",
+        "emotional_attachment": "low-moderate — convenience-driven with occasional craving satisfaction",
+        "health_consciousness": "moderate — doctor-advised awareness creating guilt but not behavior change",
+        "family_influence": "none",
+        "brand_loyalty": "moderate — preference for local smash spot but uses multiple platforms",
+        "novelty_seeking": "moderate — mood-dependent, switches between loaded and simple",
+        "decision_driver": "delivery convenience and app availability"
+      }
+    },
+    {
+      "interview_id": "INT-016",
+      "date": "2024-11-30",
+      "interviewer": "Marcus Webb",
+      "respondent_name": "Amara",
+      "transcript": "Interviewer: \"What's your burger experience like?\"\nAmara: \"I'm Nigerian-American and I didn't really grow up with burgers as a thing in our house. I came to them late—college mostly. But now I'm really into it as like an exploration of American food culture.\"\n\nInterviewer: \"What do you like to order?\"\nAmara: \"I like bold flavors. I'll try anything once. I've done burgers with jerk seasoning, with plantains, with suya spice rub. I love when a chef does something unexpected with it. I went to a place last month that did a jollof rice-stuffed burger—I went twice in the same week.\"\n\nInterviewer: \"Where do you go?\"\nAmara: \"Independent spots mostly. Places that have a story or a chef behind them. I look them up before I go. I read the about page. I want to know who made this.\"\n\nInterviewer: \"How often do you go?\"\nAmara: \"Probably once a week. Sometimes more if something new opens up.\"\n\nInterviewer: \"Any dietary stuff?\"\nAmara: \"I don't eat pork, for religious reasons. So no bacon. That limits me a bit but I work around it.\"\n\nInterviewer: \"What would make it better?\"\nAmara: \"More cultural variety in the flavor profiles. I feel like American burgers are so same-same. There's a whole world of spice out there and most places are afraid of it. And clearer labeling for halal and pork-free options.\"",
+      "toppings": {
+        "liked": ["jalapeños", "special sauce / house sauce", "caramelized onions"],
+        "disliked": ["bacon (religious restriction)"],
+        "other": ["suya spice rub (wished for)", "plantains (tried and enjoyed)", "jerk seasoning (tried and enjoyed)"]
+      },
+      "locations": [
+        {
+          "type": "independent specialty restaurants",
+          "details": "Chef-driven, story-forward burger spots; researches before visiting",
+          "frequency": "weekly"
+        }
+      ],
+      "meal_times": ["lunch", "dinner / evening"],
+      "primary_meal_occasion": "intentional culinary exploration",
+      "context": ["solo / alone", "social gathering / friends", "sit-down restaurant"],
+      "primary_context": "Cultural and culinary discovery experience",
+      "drivers": ["specific craving (bold flavors)", "adventurous / novelty seeking", "social / family bonding"],
+      "key_phrases": ["exploration of American food culture", "I want to know who made this", "afraid of it", "same-same", "went twice in the same week"],
+      "taste_preferences": ["spicy", "adventurous / unusual flavors", "savory / umami-heavy"],
+      "price_sensitivity": "mid-range",
+      "price_notes": "Willing to spend for independent/chef-driven experiences; price is secondary to cultural and flavor value",
+      "competitors": [],
+      "dietary_needs": ["no pork — religious restriction", "halal preferred"],
+      "unmet_needs": ["more culturally diverse flavor profiles in mainstream burger menus", "clear halal and pork-free labeling at restaurants"],
+      "demographics": {
+        "age_range": "26-35",
+        "gender": "female",
+        "location": "urban",
+        "household_type": "single"
+      },
+      "quality_rating": "high",
+      "research_notes": "Highly engaged food-culture consumer who approaches burgers as a lens into cultural identity. Represents a growing multicultural segment underserved by flavor homogeneity. Her halal need is a hard constraint and menu clarity would increase her confidence and visit frequency.",
+      "strategic_summary": "Amara is an adventurous flavor seeker who is also a cultural bridge consumer. She represents demand for global flavor integration in American burger formats. Halal transparency and bold menu innovation would win and retain her segment. She is also a repeat visitor when deeply impressed — high loyalty potential when flavor curiosity is satisfied.",
+      "status": "ready to submit",
+      "behavioral_profile": {
+        "burger_frequency": "high (weekly)",
+        "emotional_attachment": "moderate-high — tied to cultural identity exploration",
+        "health_consciousness": "low — no dietary concern beyond religious restriction",
+        "family_influence": "none",
+        "brand_loyalty": "very low — curiosity-driven, anti-chain",
+        "novelty_seeking": "very high — primary motivator",
+        "decision_driver": "cultural flavor novelty and chef-driven storytelling"
+      }
+    }
+  ]
+}
